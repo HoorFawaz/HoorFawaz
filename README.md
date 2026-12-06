@@ -26,6 +26,18 @@ Always curious, always building something.
 
 ## 💡 Things I've Built
 
+### ⚙️ [ATAD | عَتاد](https://github.com/HoorFawaz/atad)
+
+A modular cybersecurity toolkit currently focused on SOC and DFIR, automating evidence collection, correlation, analysis, and report generation.
+
+`Python` `Sigma` `YARA` `Nmap` `Pytest` `GitHub Actions CI`
+
+### 🕵🏻‍♀️ [ForenTrace](https://github.com/HoorFawaz/ForenTrace) · [Live Demo](https://forentrace.onrender.com)
+
+An interactive DFIR training platform with guided investigations and automated report evaluation.
+
+`React` `TypeScript` `Tailwind CSS` `FastAPI` `PostgreSQL`
+
 ### 🛡️ [HISN | حصن](https://github.com/HoorFawaz/HISN)
 
 A DNS-based phishing protection system that helps secure all devices connected to a home network.
@@ -37,12 +49,6 @@ A DNS-based phishing protection system that helps secure all devices connected t
 A tool for testing Sigma detection rules against evolving attack techniques, identifying detection gaps and improving rule reliability.
 
 `Python` `Sigma` `PyYAML` `Streamlit` `Pytest` `GitHub Actions CI`
-
-### 🕵🏻‍♀️ [ForenTrace](https://github.com/HoorFawaz/ForenTrace) · [Live Demo](https://forentrace.onrender.com)
-
-An interactive DFIR training platform with guided investigations and automated report evaluation.
-
-`React` `TypeScript` `Tailwind CSS` `FastAPI` `PostgreSQL`
 
 ### 📖 [BASEERAH AI | بصيرة](https://github.com/HoorFawaz/Baseerah-AI) · [Live Demo](https://baseerah-ai-sigma.vercel.app)
 
